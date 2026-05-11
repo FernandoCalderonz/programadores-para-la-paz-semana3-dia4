@@ -1,8 +1,8 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Fernando Calderon
+Fecha:11 05 2026
+Nombre de la rama:Fernando_Calderon
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,14 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 
 Respuesta:
+Organizar la información comunitaria en listas claras es importante
+porque permite que todas las personas entiendan mejor lo que sucede
+en su comunidad. La claridad de la información ayuda a evitar
+confusiones y facilita la participación ciudadana en actividades,
+decisiones y propuestas. Además, cuando la información es revisable
+y transparente, las personas sienten más confianza en los procesos comunitarios.
+También permite hacer un mejor seguimiento comunitario de los compromisos
+y necesidades del barrio o grupo social. El uso de un lenguaje claro ayuda a
+que incluso quienes no tienen muchos conocimientos técnicos puedan comprender
+la información. Finalmente, una buena organización también contribuye a prevenir
+la desinformación y fortalece la comunicación entre los miembros de la comunidad.
